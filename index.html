@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GGMU HUB - ANH 3 BẮT CỰC</title>
+    <style>
+        body { background-color: #1a1a1a; color: white; font-family: sans-serif; text-align: center; padding-top: 50px; }
+        .box { border: 2px solid cyan; display: inline-block; padding: 20px; border-radius: 15px; box-shadow: 0 0 20px cyan; }
+        h1 { color: #ff0000; text-shadow: 2px 2px black; }
+        button { background: cyan; border: none; padding: 10px 20px; cursor: pointer; font-weight: bold; border-radius: 5px; }
+        .key-box { margin-top: 20px; color: yellow; font-size: 20px; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>🔴 GGMU HUB BETA 1 🏆</h1>
+        <p>By: <b>Anh 3 Bắt Cực</b></p>
+        <p>Status: <span style="color: lime;">WORKING ✅</span></p>
+        <hr>
+        <div class="key-box">Daily Key: <span id="key">Loading...</span></div>
+        <p><i>(Key resets every midnight)</i></p>
+        <button onclick="copyScript()">COPY SCRIPT</button>
+        <br><br>
+        <a href="https://discord.gg/yourlink" style="color: cyan;">JOIN DISCORD</a>
+    </div>
+
+    <script>
+        // Tự động tạo Key giống trong Script của bro
+        const d = new Date();
+        const dailyKey = "GGMU" + d.getDate() + (d.getMonth() + 1);
+        document.getElementById("key").innerText = dailyKey;
+
+        function copyScript() {
+            const script = "loadstring(game:HttpGet('...'))()"; // Dán link script vào đây
+            navigator.clipboard.writeText(script);
+            alert("Đã copy Script thành công!");
+        }
+    </script>
+</body>
+</html>
